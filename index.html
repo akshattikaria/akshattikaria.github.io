@@ -3,207 +3,217 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Akshat Tikaria | Computer Engineering Student</title>
-<meta name="description" content="Portfolio of Akshat Tikaria, a third-year Computer Engineering student at VJTI Mumbai. Applied AI, full-stack projects, and internships at DRDO CAIR and Sarv Webs.">
-<meta property="og:title" content="Akshat Tikaria | Computer Engineering Student">
-<meta property="og:description" content="Applied AI, full-stack projects and internships at DRDO CAIR and Sarv Webs.">
+<title>Akshat Tikaria | AI and Full-Stack Developer</title>
+<meta name="description" content="Akshat Tikaria builds AI systems and the complete products around them. 14 projects, internships at DRDO's AI lab and Sarv, and a third-year engineer at VJTI Mumbai.">
+<meta property="og:title" content="Akshat Tikaria | AI and Full-Stack Developer">
+<meta property="og:description" content="Akshat Tikaria builds AI systems and the complete products around them. 14 projects, internships at DRDO's AI lab and Sarv, and a third-year engineer at VJTI Mumbai.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://akshattikaria.github.io/">
+<meta property="og:image" content="https://akshattikaria.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070c26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1238'/%3E%3Cpath d='M13 0h6l9 25H4z' fill='%23f4e6cb' opacity='.45'/%3E%3Cellipse cx='16' cy='25' rx='12' ry='3.5' fill='%23f4e6cb'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f4f6f8;--surface:#fff;--ink:#13202b;--muted:#4d5f6e;--line:#d5dce2;--accent:#1f4fd8;--accent-ink:#fff;--chip:#e6ecf7;
---head:'Bricolage Grotesque',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1820;--surface:#16232d;--ink:#e8eef3;--muted:#a3b3c0;--line:#2a3b48;--accent:#7ea2ff;--accent-ink:#0e1820;--chip:#203245}}
-:root[data-theme="dark"]{--bg:#0e1820;--surface:#16232d;--ink:#e8eef3;--muted:#a3b3c0;--line:#2a3b48;--accent:#7ea2ff;--accent-ink:#0e1820;--chip:#203245}
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
-*,*::before,*::after{box-sizing:inherit}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
-a{color:var(--accent)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--accent-ink);padding:8px 14px;border-radius:6px;z-index:10}
-.skip:focus{left:8px}
-header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 16px}
-.nav-in{max-width:960px;margin:auto;display:flex;align-items:center;gap:8px;min-height:56px}
-.nav-in nav{display:flex;gap:2px;overflow-x:auto;flex:1}
-.nav-in nav a{color:var(--muted);text-decoration:none;padding:12px 10px;border-radius:6px;white-space:nowrap;font-weight:500;min-height:44px}
-.nav-in nav a[aria-current="true"]{color:var(--ink);box-shadow:inset 0 -3px var(--accent)}
-.nav-in nav a:hover{color:var(--ink)}
-button{font:inherit;cursor:pointer}
-.icon-btn{min-width:44px;min-height:44px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:0 12px;white-space:nowrap}
-main{max-width:960px;margin:auto;padding:0 16px 64px}
-.hero{padding:72px 0 40px}
-.hero h1{font:700 clamp(2.6rem,9vw,5.2rem)/1 var(--head);letter-spacing:-.03em;margin:0 0 16px}
-.hero p{max-width:60ch;font-size:1.15rem;color:var(--muted);margin:0 0 24px}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:500}
-.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.btn:hover{border-color:var(--accent)}
-section{padding:40px 0;border-top:1px solid var(--line)}
-h2{font:700 1.9rem/1.2 var(--head);margin:0 0 20px;letter-spacing:-.01em}
-h3{font:700 1.2rem/1.3 var(--head);margin:0}
-.item{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:14px}
-.item .meta{color:var(--muted);font-size:.95rem;margin:2px 0 8px}
-.item ul{margin:8px 0 0;padding-left:20px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
-.chip{background:var(--chip);color:var(--ink);border-radius:999px;padding:3px 12px;font-size:.88rem;border:1px solid transparent}
-button.chip{min-height:44px;padding:0 16px;font-size:.95rem;margin:0}
-button.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
-details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--accent);font-weight:500}
-.filters{margin-bottom:16px}
-.count{color:var(--muted);margin:0 0 12px;font-size:.95rem}
-.skills dt{font-weight:500;margin-top:14px}
-.skills dd{margin:6px 0 0}
-.empty{color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:18px}
-footer{max-width:960px;margin:auto;padding:24px 16px 40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..900&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav"><div class="nav-in">
-  <nav id="nav" aria-label="Sections"></nav>
-  <button class="icon-btn" id="theme" aria-label="Switch theme" title="Switch theme">◐ Theme</button>
-</div></header>
-<main id="main"></main>
-<footer id="foot"></footer>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="hero" id="top">
+  <canvas aria-hidden="true"></canvas>
+  <nav aria-label="Main"><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="intro">
+    <h1>Akshat Tikaria</h1>
+    <p class="lead">I build AI systems and the complete products around them. I've built 14 projects and interned at DRDO's AI lab, and I'm only in my third year at VJTI, Mumbai.</p>
+    <p class="cta"><a class="main" href="#work">See my work</a><a href="https://github.com/akshattikaria">GitHub</a><a href="https://www.linkedin.com/in/akshat-tikaria-ab25463a9">LinkedIn</a></p>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <div class="tilt"><div class="ring">
+        <div class="side" data-n="Quant-RAG" style="--i:0"><div class="win"><div class="bar"><i></i><i></i><i></i><b>Quant-RAG</b></div><img src="img/quant.webp" width="1200" height="750" alt=""><p class="cap"><strong>14 of 15</strong> unseen questions right on the first try</p></div></div>
+        <div class="side" data-n="VoltNest" style="--i:1"><div class="win"><div class="bar"><i></i><i></i><i></i><b>VoltNest</b></div><img src="img/volt.webp" width="1200" height="750" alt=""><p class="cap"><strong>700+</strong> automated tests and database checks behind it</p></div></div>
+        <div class="side" data-n="Clockwork" style="--i:2"><div class="win"><div class="bar"><i></i><i></i><i></i><b>Clockwork</b></div><img src="img/clock.webp" width="1200" height="750" alt=""><p class="cap"><strong>417</strong> automated tests passing</p></div></div>
+        <div class="side" data-n="Video Editing MCP" style="--i:3"><div class="win"><div class="bar"><i></i><i></i><i></i><b>Video Editing MCP</b></div><img src="img/video.webp" width="1200" height="750" alt=""><p class="cap"><strong>14 tools</strong> that turn an AI chat into a video editor</p></div></div>
+        <div class="side" data-n="HTE Q&amp;A Assistant" style="--i:4"><div class="win"><div class="bar"><i></i><i></i><i></i><b>HTE Q&amp;A Assistant</b></div><img src="img/hte.webp" width="1200" height="750" alt=""><p class="cap"><strong>10 of 11</strong> test questions found the right document</p></div></div>
+        <div class="side" data-n="MusicMap" style="--i:5"><div class="win"><div class="bar"><i></i><i></i><i></i><b>MusicMap</b></div><img src="img/music.webp" width="1200" height="750" alt=""><p class="cap"><strong>80%</strong> of the time, the right genre is in its top three</p></div></div>
+    </div></div>
+  </div>
+  <button class="hold" type="button" hidden>Pause motion</button>
+</header>
 
-<script>
-/* ============ EDIT YOUR CONTENT HERE ============
-   Change any text, add or remove items in the lists, and the page updates.
-   Keep the quotes and commas as they are. */
-const DATA = {
-  name: "Akshat Tikaria",
-  tagline: "Computer Engineering student at VJTI, Mumbai",
-  bio: "Third-year B.Tech student (MHT-CET State Rank 15) building applied AI systems, full-stack web apps and backend services. Interned at DRDO's CAIR and Sarv Webs.",
-  email: "tikariaakshat@gmail.com",
-  location: "Mumbai, India",
-  links: {
-    GitHub: "https://github.com/akshattikaria",
-    LinkedIn: "https://www.linkedin.com/in/akshat-tikaria-ab25463a9"
-  },
-  experience: [
-    { role: "Technical Intern", org: "CAIR, DRDO, Bengaluru", dates: "May 2026 to Aug 2026",
-      points: ["Contributed to backend engineering and applied AI work at the Centre for Artificial Intelligence and Robotics, a Ministry of Defence R&D lab.",
-               "Built software workflows under strict data-security and confidentiality rules."] },
-    { role: "Software Development Intern", org: "Sarv Webs Pvt. Ltd.", dates: "May 2026 to Jun 2026",
-      points: ["Built a preprocessing pipeline for an AI parser that turns synced mobile data into structured output using locally hosted models.",
-               "Migrated data between Elasticsearch and PostgreSQL with schema integrity and zero data loss.",
-               "Helped with backend QA by running guided test cases."] }
-  ],
-  projects: [
-    { title: "HTE Administrative Q&A Assistant", note: "VJTI AI Hackathon 2026", tags: ["AI","Python"],
-      stack: ["Python","Gemini Vision","ChromaDB","Sentence-Transformers","PyMuPDF","Streamlit"],
-      summary: "A RAG assistant that answers questions from 80+ scanned government circulars.",
-      points: ["OCR and extraction pipeline with PyMuPDF and Gemini Vision, with page-level English verification.",
-               "Offline semantic search with BAAI/bge-small-en-v1.5 and ChromaDB: 91% retrieval hit-rate, 0 hallucinations in tests.",
-               "Streamlit interface with cited answers, page numbers, relevance scores and cached PDF downloads."], link: "" },
-    { title: "Student Success Hub", note: "Academic monitoring platform", tags: ["Web","Full-stack"],
-      stack: ["React","TypeScript","Node.js","Express","Tailwind CSS","Vite"],
-      summary: "A multi-role platform for spotting academic risk early and managing interventions.",
-      points: ["Role-based dashboards for Student, Teacher, Advisor, HOD and Admin with permission guards.",
-               "Risk scoring, automated intervention workflows, counseling sessions and department reports."], link: "" },
-    { title: "Mental Wellbeing Web App", note: "", tags: ["Web","Full-stack"],
-      stack: ["React","Node.js","Express","SQLite","JavaScript"],
-      summary: "Self-assessments, mood tracking and guided breathing in one place.",
-      points: ["Questionnaires and continuous mood tracking.","Support chatbot for on-demand guidance and resources."], link: "" },
-    { title: "AI Gym Trainer with Diet Chatbot", note: "", tags: ["AI","Python"],
-      stack: ["Python","OpenCV","MediaPipe","LangChain","Gemini API","Streamlit"],
-      summary: "A real-time workout coach that counts reps and scores form from your webcam.",
-      points: ["Pose estimation and joint-angle calculation with MediaPipe.",
-               "LangChain diet assistant using Gemini with PDF-based retrieval."], link: "" },
-    { title: "Hospital Management System", note: "", tags: ["Web","Full-stack"],
-      stack: ["Python","Flask","SQLite","HTML5","CSS3","JavaScript"],
-      summary: "Role-based hospital app for doctors, patients, receptionists and admins.",
-      points: ["Live patient queue tracking and automated appointment scheduling.","Digitized consultation workflows with strict data integrity rules."], link: "" }
-  ],
-  skills: {
-    "Languages": ["C++","Java","Python","JavaScript","TypeScript","SQL"],
-    "Web": ["React","Node.js","Express","Flask","Tailwind CSS","Vite","REST APIs"],
-    "AI and data": ["LangChain","Gemini API","OpenCV","MediaPipe","ChromaDB","Sentence-Transformers","NumPy"],
-    "Databases and tools": ["PostgreSQL","Elasticsearch","SQLite","Git","GitHub","Streamlit"],
-    "Core CS": ["Data Structures and Algorithms","OOP","DBMS","Operating Systems","Cybersecurity basics"]
-  },
-  education: [
-    { title: "B.Tech, Computer Engineering (Third Year)", org: "Veermata Jijabai Technological Institute (VJTI), Mumbai", dates: "Expected 2028",
-      note: "MHT-CET 99.995 percentile, State Rank 15." },
-    { title: "Higher Secondary (Class XII)", org: "Ryan International School, Chembur", dates: "", note: "First Division" },
-    { title: "Secondary (Class X)", org: "A.E.C.S-4, Mumbai", dates: "", note: "First Division" }
-  ],
-  certifications: [
-    "Getting Started with Deep Learning, NVIDIA DLI (Jul 2026)",
-    "Accelerating End-to-End Data Science Workflows, NVIDIA DLI (Jan 2026)",
-    "Building LLM Applications With Prompt Engineering, NVIDIA DLI (Jan 2026)",
-    "Job Bridge Program in AI, Unlox Edge with Trivion Technology (Mar 2026)",
-    "Java Collections & Data Structures, AI for Better Life (Feb 2026)",
-    "Java Essentials, AI for Better Life (Feb 2026)",
-    "Cyber Security Learning Program, 1stop.ai at IIT Guwahati (Feb 2025)"
-  ],
-  activities: [
-    "Rank 1 at the A.E.C.S-4 Science Exhibition three years in a row.",
-    "Volunteer, The School Challenge Mumbai (Agastya International Foundation and J.P. Morgan).",
-    "Volunteer, Annual Blood Donation Camp, Anushakti Nagar (Tata Memorial Foundation)."
-  ],
-  /* Add blog posts like: { title: "My post", url: "https://...", date: "Oct 2026" } */
-  blog: []
-};
-/* ============ END OF EDITABLE CONTENT ============ */
+<main>
+<ul class="facts">
+  <li><strong>Rank 15</strong> in all of Maharashtra in MHT-CET, with 99.995 percentile</li>
+  <li><strong>2</strong> internships, at DRDO's AI lab and at Sarv</li>
+  <li><strong>14</strong> projects, from AI agents to full marketplaces</li>
+  <li><strong>1,500+</strong> automated tests and checks behind Quant-RAG, VoltNest and Clockwork</li>
+</ul>
 
-const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const $ = (s, r = document) => r.querySelector(s);
-const chips = a => `<div class="chips">${a.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div>`;
-const ul = a => `<ul>${a.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`;
-const sec = (id, title, body) => `<section id="${id}" aria-labelledby="${id}-h"><h2 id="${id}-h">${title}</h2>${body}</section>`;
-const D = DATA;
-const lk = Object.entries(D.links);
+<section id="experience" class="band xp">
+  <h2>Experience</h2>
+  <div class="jobs">
+    <article>
+      <h3>Technical Intern, CAIR (DRDO)</h3>
+      <p class="k">Centre for Artificial Intelligence and Robotics. May to August 2026</p>
+      <p>I contributed to backend engineering and applied AI at a premier Ministry of Defence R&amp;D laboratory during a 3-month internship.</p>
+      <p>I designed and built scalable software workflows under strict data-security, integrity and confidentiality protocols.</p>
+      <p class="hook">It was work for a defence lab, so I keep the details private.</p>
+    </article>
+    <article>
+      <h3>Software Development Intern, Sarv</h3>
+      <p class="k">May to June 2026</p>
+      <p>I pitched an AI system to my manager, got the go-ahead and built the whole thing. It takes messy phone contacts like "Rahul bhaiya plumber" and works out the person's real name.</p>
+      <p>A rules engine I designed settles the clear cases, using a dictionary of 24,000 Indian first names. It also filters out businesses, helplines and gibberish. A local AI model takes only the hard ones, and names it confirms make the system smarter for the next run.</p>
+      <dl class="gains">
+        <div><dt>Contacts processed</dt><dd>10,000</dd></div>
+        <div><dt>Rules engine speed</dt><dd>80,000/sec</dd></div>
+      </dl>
+      <p>I also moved data between Elasticsearch and PostgreSQL, and tested the backend with the senior developers.</p>
+    </article>
+  </div>
+</section>
 
-function projectCards(filter) {
-  const list = D.projects.filter(p => filter === 'All' || p.tags.includes(filter));
-  $('#count').textContent = `Showing ${list.length} of ${D.projects.length} projects`;
-  $('#plist').innerHTML = list.map(p => `<article class="item"><h3>${esc(p.title)}</h3>
-    <p class="meta">${esc(p.note || '')}</p><p style="margin:0">${esc(p.summary)}</p>${chips(p.stack)}
-    <details><summary>Show details</summary>${ul(p.points)}${p.link ? `<p><a href="${esc(p.link)}" target="_blank" rel="noopener">View code (opens in a new tab)</a></p>` : ''}</details></article>`).join('');
-}
+<section id="work" class="band">
+  <h2>Projects</h2>
+  <div class="ps">
+    <article class="p">
+      <div class="pw"><div class="win"><div class="bar"><i></i><i></i><i></i><b>Quant-RAG</b></div><img src="img/quant.webp" width="1200" height="750" loading="lazy" alt="Quant-RAG answering what a set of shares is worth: 16,112.14 US dollars"></div></div>
+      <div class="pt">
+        <h3>Quant-RAG</h3>
+        <p>An AI data analyst that shows its work. Ask a question in plain English and it writes a program, checks it for safety, runs it in a sealed sandbox and hands you the answer with the code behind it.</p>
+        <p>I built every layer: the AI agent, the safety checker, the sandbox, the API, the web app and a version that runs entirely in your browser.</p>
+        <p class="stat"><strong>14 of 15</strong> unseen questions right on the first try</p>
+        <p class="k">Python, FastAPI, LangChain, Gemini, FAISS, Docker, Next.js</p>
+        <p class="go"><a href="https://akshattikaria.github.io/QUANT-RAG-PROJECT-BY-AKSHAT-TIKARIA/">Try Quant-RAG</a><a href="https://github.com/akshattikaria/QUANT-RAG-PROJECT-BY-AKSHAT-TIKARIA" aria-label="Code: Quant-RAG">Code</a></p>
+      </div>
+    </article>
+    <article class="p">
+      <div class="pw"><div class="win"><div class="bar"><i></i><i></i><i></i><b>VoltNest</b></div><img src="img/volt.webp" width="1200" height="750" loading="lazy" alt="VoltNest home page with a charger search and a map of Mumbai"></div></div>
+      <div class="pt">
+        <h3>VoltNest</h3>
+        <p>A complete two-sided marketplace for EV charging. Drivers find and book a charger, hosts list and run them, and the live demo lets you play both sides.</p>
+        <p>The hard parts are solved: two people can&#x27;t book the same slot, and retrying a payment never charges twice. The demo uses sample data and can take a minute to wake.</p>
+        <p class="stat"><strong>700+</strong> automated tests and database checks behind it</p>
+        <p class="k">Next.js, TypeScript, PostgreSQL, Supabase, SQLite</p>
+        <p class="go"><a href="https://voltnest-demo.onrender.com">Try VoltNest</a><a href="https://github.com/akshattikaria/Volt_Nest_Ev" aria-label="Code: VoltNest">Code</a></p>
+      </div>
+    </article>
+    <article class="p">
+      <div class="pw"><div class="win"><div class="bar"><i></i><i></i><i></i><b>Clockwork</b></div><img src="img/clock.webp" width="1200" height="750" loading="lazy" alt="Clockwork comparing clash-free timetables on three charts"></div></div>
+      <div class="pt">
+        <h3>Clockwork</h3>
+        <p>Builds clash-free college timetables while balancing idle gaps, room use and teacher workload all at once.</p>
+        <p>I led the team of four. When a teacher is away or a room closes, it repairs the timetable while limiting how many classes move. Tested on sample college data.</p>
+        <p class="stat"><strong>417</strong> automated tests passing</p>
+        <p class="k">Python, NSGA-II, OR-Tools, FastAPI, React</p>
+        <p class="go"><a href="https://github.com/akshattikaria/Optimization-Project-OT-BY-AKSHAT-MANAV-KRISH-PARTH" aria-label="Code: Clockwork">Code</a></p>
+      </div>
+    </article>
+    <article class="p">
+      <div class="pw"><div class="win"><div class="bar"><i></i><i></i><i></i><b>Video Editing MCP</b></div><img src="img/video.webp" width="1200" height="750" loading="lazy" alt="Video demo: Claude makes a video from three lake shots"></div></div>
+      <div class="pt">
+        <h3>Video Editing MCP</h3>
+        <p>Edit a video just by talking to Claude. I built the tool server that lets AI cut, reorder, slow down and add sound to real footage.</p>
+        <p>It remembers every shot, so a change remakes only what changed. One edit in the demo took 1.8 seconds.</p>
+        <p class="stat"><strong>14 tools</strong> that turn an AI chat into a video editor</p>
+        <p class="k">Python, Model Context Protocol, FFmpeg</p>
+        <p class="go"><a href="https://github.com/akshattikaria/Video-editing-MCP" aria-label="Demo and code: Video Editing MCP">Demo and code</a></p>
+      </div>
+    </article>
+    <article class="p">
+      <div class="pw"><div class="win"><div class="bar"><i></i><i></i><i></i><b>HTE Q&amp;A Assistant</b></div><img src="img/hte.webp" width="1200" height="750" loading="lazy" alt="How the assistant works: scanned circular, Gemini Vision reads it, offline search finds the passage, answer with its page number"></div></div>
+      <div class="pt">
+        <h3>HTE Q&amp;A Assistant</h3>
+        <p>Answers questions about Maharashtra&#x27;s education circulars and points to the exact page it used, even when the circular is a scan.</p>
+        <p>Gemini Vision reads the scans, then search runs offline. It turned down all 4 test questions it had no answer for. Built for the VJTI AI Hackathon 2026.</p>
+        <p class="stat"><strong>10 of 11</strong> test questions found the right document</p>
+        <p class="k">Python, Gemini Vision, ChromaDB, Sentence-Transformers, Streamlit</p>
+        <p class="go"><a href="https://github.com/akshattikaria/hte-rag-assistant" aria-label="Code: HTE Q&amp;A Assistant">Code</a></p>
+      </div>
+    </article>
+    <article class="p">
+      <div class="pw"><div class="win"><div class="bar"><i></i><i></i><i></i><b>MusicMap</b></div><img src="img/music.webp" width="1200" height="750" loading="lazy" alt="Bar chart comparing the accuracy of nine models"></div></div>
+      <div class="pt">
+        <h3>MusicMap</h3>
+        <p>Works out a song&#x27;s genre from 518 measurements of its sound. Upload your own track and see its top three matches.</p>
+        <p>We trained nine models and combined the best. Its top-three score is more than double what guessing gets. Built with Aniket Shinde.</p>
+        <p class="stat"><strong>80%</strong> of the time, the right genre is in its top three</p>
+        <p class="k">Python, scikit-learn, LightGBM, Streamlit</p>
+        <p class="go"><a href="https://github.com/akshattikaria/ML_MUSIC_PROJECT_BY_AKSHAT_AND_ANIKET" aria-label="Code: MusicMap">Code</a></p>
+      </div>
+    </article>
+  </div>
+</section>
 
-const tags = ['All', ...new Set(D.projects.flatMap(p => p.tags))];
-const html = `
-<div class="hero"><h1>${esc(D.name)}</h1><p>${esc(D.tagline)}. ${esc(D.bio)}</p>
-<div class="btns"><a class="btn primary" href="#projects">See projects</a><a class="btn" href="mailto:${esc(D.email)}">Email me</a>
-${lk.map(([k, v]) => `<a class="btn" href="${esc(v)}" target="_blank" rel="noopener">${esc(k)}<span class="sr" style="position:absolute;left:-999px"> (opens in a new tab)</span></a>`).join('')}</div></div>
-${sec('experience', 'Experience', D.experience.map(e => `<div class="item"><h3>${esc(e.role)}</h3><p class="meta">${esc(e.org)} · ${esc(e.dates)}</p>${ul(e.points)}</div>`).join(''))}
-${sec('projects', 'Projects', `<div class="filters chips" role="group" aria-label="Filter projects by type">${tags.map((t, i) => `<button class="chip" data-f="${esc(t)}" aria-pressed="${i === 0}">${esc(t)}</button>`).join('')}</div><p class="count" id="count" aria-live="polite"></p><div id="plist"></div>`)}
-${sec('skills', 'Skills', `<dl class="skills" style="margin:0">${Object.entries(D.skills).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${chips(v).replace('chips"', 'chips" style="margin:0"')}</dd>`).join('')}</dl>`)}
-${sec('education', 'Education', D.education.map(e => `<div class="item"><h3>${esc(e.title)}</h3><p class="meta">${esc(e.org)}${e.dates ? ' · ' + esc(e.dates) : ''}</p><p style="margin:0">${esc(e.note)}</p></div>`).join('')
-  + `<h3 style="margin:24px 0 10px">Certifications</h3><div class="item">${ul(D.certifications).replace('<ul>', '<ul style="margin:0">')}</div>`)}
-${sec('beyond', 'Activities and blog', `<div class="item"><h3>Honors and volunteering</h3>${ul(D.activities)}</div>
-<div class="item"><h3>Blog</h3>${D.blog.length ? ul(D.blog.map(b => b.title)).replace(/<li>(.*?)<\/li>/g, (m, t) => { const b = D.blog.find(x => esc(x.title) === t); return `<li><a href="${esc(b.url)}" target="_blank" rel="noopener">${t}</a> ${esc(b.date || '')}</li>`; }) : '<p class="empty" style="margin:8px 0 0">No posts yet. Add your first one in the blog list at the top of this file.</p>'}</div>`)}
-${sec('contact', 'Contact', `<p>Based in ${esc(D.location)}. The quickest way to reach me is email.</p><div class="btns"><a class="btn primary" href="mailto:${esc(D.email)}">${esc(D.email)}</a>${lk.map(([k, v]) => `<a class="btn" href="${esc(v)}" target="_blank" rel="noopener">${esc(k)}</a>`).join('')}</div>`)}`;
+<section class="band deep">
+  <h2>Deeper work</h2>
+  <ul>
+    <li><h3>37 optimisation algorithms</h3><p>I coded and compared 37 methods for problems with competing goals, from NSGA-III to swarm intelligence.</p><p class="k">Python, NumPy</p><p class="go"><a href="https://github.com/akshattikaria/OT_LAB_EXPERIMENT_7_BY_AKSHAT_TIKARIA" aria-label="Code: 37 optimisation algorithms">Code</a></p></li>
+    <li><h3>Kernels, compilers and quantum</h3><p>Ten experiments in one project: a new memory allocator for the xv6 operating system, a small optimising compiler, quantum models and an EV charging planner that cut costs by 49% on 15 sample cases.</p><p class="k">C, Python, OpenMP, Qiskit</p><p class="go"><a href="https://github.com/akshattikaria/OT_LAB_ASSIGNMENT_8" aria-label="Code: Kernels, compilers and quantum">Code</a></p></li>
+    <li><h3>Quantum search</h3><p>Used simulated Grover search to pick the best of 16 factory setups, then confirmed the answer with an exact check.</p><p class="k">Python, Qiskit, scikit-learn</p><p class="go"><a href="https://github.com/akshattikaria/OT_LAB_ESE_Q4" aria-label="Code: Quantum search">Code</a></p></li>
+    <li><h3>Open source</h3><p>I submitted a bug fix and two new Fourier transform gradients to autograd, a Python library with 7,500 stars on GitHub. Both are awaiting review.</p><p class="k">Python, NumPy</p><p class="go"><a href="https://github.com/HIPS/autograd/pull/845" aria-label="Bug fix: Open source">Bug fix</a><a href="https://github.com/HIPS/autograd/pull/844" aria-label="Fourier gradients: Open source">Fourier gradients</a></p></li>
+  </ul>
+</section>
 
-$('#main').innerHTML = html;
-$('#foot').innerHTML = `© ${new Date().getFullYear()} ${esc(D.name)} · <a href="#main" style="display:inline-block;padding:10px 0">Back to top</a>`;
-$('#nav').innerHTML = [['experience','Experience'],['projects','Projects'],['skills','Skills'],['education','Education'],['beyond','Activities'],['contact','Contact']]
-  .map(([id, t]) => `<a href="#${id}">${t}</a>`).join('');
+<section class="band more">
+  <h2>And eight more</h2>
+  <ul>
+    <li><h3>AI Gym Trainer</h3><p>A personal trainer in your webcam. It tracks your elbow angle live, counts reps on each arm, scores the set and charts your week.</p><p class="k">Python, OpenCV, MediaPipe, LangChain</p><p><a href="https://github.com/akshattikaria/AI-GYM-PROJECT-BY-AKSHAT" aria-label="Code: AI Gym Trainer">Code</a></p></li>
+    <li><h3>Student Success Hub</h3><p>Flags students who are falling behind and tracks the plan to help them, with dashboards for five kinds of user.</p><p class="k">React, TypeScript, Node.js</p><p><a href="https://github.com/akshattikaria/student_success_hub" aria-label="Code: Student Success Hub">Code</a></p></li>
+    <li><h3>Hospital Management</h3><p>Patients, doctors, appointments, a live queue and an audit log, with separate portals for four roles.</p><p class="k">Python, Flask, SQLite</p><p><a href="https://github.com/akshattikaria/hospital-managment-project-" aria-label="Code: Hospital Management">Code</a></p></li>
+    <li><h3>TalentLens</h3><p>Scores a resume against a job description. In this team project, I built the part where AI explains the score.</p><p class="k">React, Node.js, FastAPI, SQLite</p><p><a href="https://github.com/akshattikaria/TalentLens" aria-label="Code: TalentLens">Code</a></p></li>
+    <li><h3>Mental Wellbeing App</h3><p>Self-assessments, mood trends, journaling and guided breathing, saved to your own account.</p><p class="k">React, Node.js, SQLite</p><p><a href="https://github.com/akshattikaria/Mental-Wellbeing-App" aria-label="Code: Mental Wellbeing App">Code</a></p></li>
+    <li><h3>Emotion Detector</h3><p>Reads emotions from faces on a webcam as they change.</p><p class="k">Python, DeepFace, Streamlit</p><p><a href="https://github.com/akshattikaria/Real-Time-Emotion-Detector" aria-label="Code: Emotion Detector">Code</a></p></li>
+    <li><h3>PDF Chatbot</h3><p>Give it a PDF, then ask it anything about what&#x27;s inside.</p><p class="k">Python, LangChain, Gemini</p><p><a href="https://github.com/akshattikaria/AI-Domain-Chatbot" aria-label="Code: PDF Chatbot">Code</a></p></li>
+    <li><h3>PDF Detective</h3><p>Finds text left behind under black boxes in a PDF.</p><p class="k">JavaScript, Node.js</p><p><a href="https://github.com/akshattikaria/PDF-Detective" aria-label="Code: PDF Detective">Code</a></p></li>
+  </ul>
+</section>
 
-projectCards('All');
-document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  projectCards(b.dataset.f);
-}));
+<section id="about" class="band about">
+  <h2>About</h2>
+  <div class="cols">
+    <div>
+      <h3>Skills</h3>
+      <dl>
+        <dt>Languages</dt><dd>Python, C++, Java, TypeScript, JavaScript, SQL</dd>
+        <dt>AI and machine learning</dt><dd>LangChain, Ollama, Gemini, FAISS, ChromaDB, Sentence-Transformers, PyTorch, scikit-learn, LightGBM, OpenCV, MediaPipe, NumPy</dd>
+        <dt>Parallel computing</dt><dd>CUDA, MPI</dd>
+        <dt>Web</dt><dd>React, Next.js, Node.js, Express, FastAPI, Flask, Socket.IO, Tailwind CSS</dd>
+        <dt>Data and tools</dt><dd>PostgreSQL, Elasticsearch, SQLite, Prisma, Docker, Pytest, Git, Streamlit</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Education</h3>
+      <dl>
+        <dt>B.Tech, Computer Engineering</dt><dd>Veermata Jijabai Technological Institute (VJTI), Mumbai. Third year, graduating in 2028.</dd>
+        <dt>Class XII</dt><dd>Ryan International School, Chembur. First Division.</dd>
+        <dt>Class X</dt><dd>Atomic Energy Central School No. 4, Mumbai. First Division.</dd>
+      </dl>
+      <h3>Beyond class</h3>
+      <dl>
+        <dt>School science exhibition</dt><dd>Rank 1, three years in a row</dd>
+        <dt>Volunteering</dt><dd>The School Challenge Mumbai, and a blood donation camp in Anushakti Nagar</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Certificates</h3>
+      <dl>
+        <dt>NVIDIA Deep Learning Institute</dt><dd>Getting Started with Deep Learning</dd><dd>Accelerating End-to-End Data Science Workflows</dd><dd>Building LLM Applications With Prompt Engineering</dd><dd>Rapid Application Development with LLMs</dd>
+        <dt>Unlox Edge with Trivion Technology</dt><dd>Job Bridge Program in AI</dd>
+        <dt>AI for Better Life</dt><dd>Java Collections and Data Structures</dd><dd>Java Essentials</dd>
+        <dt>1stop.ai at Alcheringa, IIT Guwahati</dt><dd>Cyber Security Learning Program</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
 
-const links = [...document.querySelectorAll('#nav a')];
-const io = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) links.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id));
-}), { rootMargin: '-40% 0px -55% 0px' });
-document.querySelectorAll('main section').forEach(s => io.observe(s));
-
-const root = document.documentElement;
-$('#theme').addEventListener('click', () => {
-  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches;
-  root.dataset.theme = dark ? 'light' : 'dark';
-  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
-});
-try { const t = localStorage.getItem('theme'); if (t) root.dataset.theme = t; } catch (e) {}
-</script>
+<footer id="contact" class="band end">
+  <h2>Let's build something.</h2>
+  <p class="mail"><a href="mailto:tikariaakshat@gmail.com">tikariaakshat@gmail.com</a></p>
+  <p class="cta"><a class="main" href="mailto:tikariaakshat@gmail.com">Email me</a><a href="https://github.com/akshattikaria">GitHub</a><a href="https://www.linkedin.com/in/akshat-tikaria-ab25463a9">LinkedIn</a></p>
+  <p><a href="#top">Back to top</a></p>
+</footer>
+<script src="main.js"></script>
 </body>
 </html>
